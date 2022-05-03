@@ -4,6 +4,7 @@
 
 
 # Controllers
-  > * ContentController
-      ** pageAction()
+  > ####ContentController
+      
+    * pageAction()
         Responsible for displaying page content. 
