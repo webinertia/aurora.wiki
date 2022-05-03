@@ -15,6 +15,6 @@
 
 
 # AdapterPluginManager
-  # Db Adapter
+  * Db Adapter
 
 # TinyMCE Integration
