@@ -5,5 +5,5 @@
 
 # Controllers
   > * ContentController
-      * pageAction()
+      ** pageAction()
         Responsible for displaying page content. 
