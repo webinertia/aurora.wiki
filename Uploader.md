@@ -16,3 +16,5 @@
 
 # Adapters
   * AdapterPluginManager
+
+# TinyMCE Integration
