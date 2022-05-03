@@ -14,7 +14,7 @@
 # Configuration
 
 
-# Adapters
-  * AdapterPluginManager
+# AdapterPluginManager
+  # Db Adapter
 
 # TinyMCE Integration
