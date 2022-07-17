@@ -1,5 +1,5 @@
 > ### app_settings
-   * G.U.I. Editable Settings
+    G.U.I. Editable Settings
        Location: /config/autoload/appsettings.php
        All settings stored in appsettings.php will be editable via a form in the admin area.
        Non Editable app_settings should be stored in the app modules module.config.php file under the same app_settings top level key and the appropriate subkey.
